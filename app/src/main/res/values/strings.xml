@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">RS-Dost</string>
+    <string name="nav_cockpit">Kokpit</string>
+    <string name="nav_log">Sohbet &amp; Rota</string>
+    <string name="nav_settings">İnterkom</string>
+    <string name="cockpit_banner_desc">Gece motosiklet sürüş kokpiti</string>
+    <string name="intercom_connected">Bağlı</string>
+    <string name="intercom_waiting">Bekleniyor</string>
+    <string name="driving_mode_start">Sürüş Modunu Başlat</string>
+    <string name="driving_mode_stop">Sürüş Modunu Durdur</string>
+    <string name="voice_orb_idle">Konuşmak için dokun</string>
+    <string name="voice_orb_listening">Dinleniyor…</string>
+    <string name="voice_orb_speaking">RS-Dost konuşuyor…</string>
+    <string name="weather_refresh_cd">Hava durumunu yenile</string>
+    <string name="send_command_cd">Komutu gönder</string>
+    <string name="command_input_hint">Örn: Kahramankazan\'a git veya Nasılsın?</string>
+    <string name="notification_channel_name">RS-Dost Sürüş Modu</string>
+    <string name="notification_channel_desc">Kask interkomu aktifken medya tuşu ve sesli yönlendirme servisi</string>
+    <string name="notification_title_active">RS-Dost Sürüş Modu Aktif</string>
+    <string name="notification_action_voice">Sesli Komut</string>
+    <string name="notification_action_stop">Durdur</string>
+</resources>

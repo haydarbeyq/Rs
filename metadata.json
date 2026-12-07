@@ -1,0 +1,8 @@
+{
+  "name": "Remix RS-Dost",
+  "description": "BLIC Y20 kask interkomu için sesli sürüş arkadaşı, canlı OpenWeatherMap yol riski analizi, navigasyon başlatıcı ve çağrı bildirim yardımcısı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
